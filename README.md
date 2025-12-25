@@ -9,6 +9,7 @@
 ![AI-Powered](https://img.shields.io/badge/AI-Gemini_3_Flash-7c3aed)
 
 Echelon Enterprise Intelligence is an elite-tier business management suite designed for high-growth global operations. By merging cutting-edge React architecture with Google's Gemini 3 Flash-Preview AI, Echelon transforms raw data into high-level executive strategy.
+<img width="1356" height="592" alt="image" src="https://github.com/user-attachments/assets/01240cae-11d8-4fe3-82fd-ffdb2aa810b9" />
 
 ---
 
