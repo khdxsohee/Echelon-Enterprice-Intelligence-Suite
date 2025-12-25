@@ -1,0 +1,8 @@
+
+{
+  "name": "Echelon Enterprise Intelligence",
+  "description": "An elite-tier AI-powered business management suite for global operations, featuring advanced predictive analytics and autonomous intelligence.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
